@@ -21,7 +21,7 @@ npm run preview  # serve the build
 | `/demos/motif-explorer` | 18 songket motifs with search, filters, keyboard dialog |
 | `/demos/components` | Buttons, field, switch, segmented control, streaming answer panel |
 | `/demos/dataset-explorer/index.html` | Original static CSV/TSV explorer |
-| `/cv` | CV with print styles. Use Print / Save PDF |
+| `/cv` | CV with print styles and a direct PDF download |
 
 ## Project docs
 
@@ -47,6 +47,16 @@ npm run preview  # serve the build
 
 Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 
+## CV PDF
+
+`public/cv/muhamad-irfan-afriyansyah-cv.pdf` is generated from `/cv` with Edge headless print, after a production preview is running:
+
+```powershell
+& "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf="public\cv\muhamad-irfan-afriyansyah-cv.pdf" "http://localhost:4173/cv"
+```
+
+Regenerate it after CV content changes. The page is A4, two pages, and the toolbar is hidden by print CSS.
+
 ## Deploy
 
 The live site is served from the `gh-pages` branch of the same repository.
@@ -65,13 +75,3 @@ Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so
 - `work-motif`, `case-motif`, `work-komponen`, `case-components`: screenshots of this site.
 - `work-dataset`, `case-dataset`: screenshots of the dataset explorer.
 - Fonts: Geist and Geist Mono, SIL OFL, self-hosted in `public/fonts`.
-
-## Deploy
-
-```bash
-npm run build:pages
-```
-
-Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so deep routes render the app on GitHub Pages, and `.nojekyll` so the assets folder is served.
-
-`vercel.json` is included for a host with real SPA rewrites. The dataset explorer is a static subfolder at `public/demos/dataset-explorer/index.html`.

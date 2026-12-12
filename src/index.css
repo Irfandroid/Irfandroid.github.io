@@ -198,7 +198,7 @@
 @media print {
   @page {
     size: A4;
-    margin: 14mm;
+    margin: 12mm;
   }
 
   html,
@@ -221,8 +221,65 @@
     text-decoration: none !important;
   }
 
+  .cv-page h1 {
+    font-size: 24pt !important;
+    line-height: 1.02;
+    margin-top: 2mm !important;
+  }
+
+  .cv-page h2 {
+    font-size: 8pt !important;
+    margin-bottom: 1.5mm;
+    break-after: avoid;
+  }
+
+  .cv-page h3 {
+    font-size: 10pt !important;
+  }
+
+  .cv-page p,
+  .cv-page li,
+  .cv-page dd,
+  .cv-page a,
+  .cv-page span {
+    font-size: 8.7pt !important;
+    line-height: 1.42 !important;
+  }
+
+  .cv-page header {
+    padding-bottom: 5mm !important;
+  }
+
+  .cv-page header p {
+    font-size: 9pt !important;
+  }
+
+  .cv-grid {
+    display: grid !important;
+    grid-template-columns: 1.9fr 1fr !important;
+    gap: 7mm !important;
+    margin-top: 6mm !important;
+  }
+
+  .cv-main {
+    grid-column: 1 !important;
+    display: block !important;
+  }
+
+  .cv-aside {
+    grid-column: 2 !important;
+    display: block !important;
+  }
+
+  .cv-main > * + *,
+  .cv-aside > * + * {
+    margin-top: 4.5mm !important;
+  }
+
   .cv-entry {
     break-inside: avoid;
     page-break-inside: avoid;
+    margin-top: 2.5mm !important;
+    padding-top: 2.5mm !important;
   }
 }

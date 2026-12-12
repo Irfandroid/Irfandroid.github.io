@@ -1,4 +1,4 @@
-import { ArrowLeft, EnvelopeSimple, Printer } from "@phosphor-icons/react";
+import { ArrowLeft, DownloadSimple, EnvelopeSimple, Printer } from "@phosphor-icons/react";
 import { Link } from "react-router-dom";
 import { ThemeToggle } from "../components/ThemeToggle";
 import {
@@ -29,8 +29,16 @@ export function CV() {
           <ThemeToggle />
           <button type="button" onClick={() => window.print()} className="btn btn-secondary">
             <Printer size={15} weight="regular" />
-            Print / Save PDF
+            Print
           </button>
+          <a
+            href="/cv/muhamad-irfan-afriyansyah-cv.pdf"
+            download
+            className="btn btn-primary"
+          >
+            <DownloadSimple size={15} weight="regular" />
+            Download PDF
+          </a>
         </div>
       </div>
 
@@ -63,8 +71,8 @@ export function CV() {
         </div>
       </header>
 
-      <div className="mt-10 grid gap-12 md:grid-cols-12 md:gap-10">
-        <div className="space-y-10 md:col-span-8">
+      <div className="cv-grid mt-10 grid gap-12 md:grid-cols-12 md:gap-10">
+        <div className="cv-main space-y-10 md:col-span-8">
           <section>
             <SectionTitle>Experience</SectionTitle>
             <div className="mt-5 space-y-7">
@@ -132,7 +140,7 @@ export function CV() {
           </section>
         </div>
 
-        <aside className="space-y-8 md:col-span-4">
+        <aside className="cv-aside space-y-8 md:col-span-4">
           <section>
             <SectionTitle>Skills</SectionTitle>
             <dl className="mt-5 space-y-4">
