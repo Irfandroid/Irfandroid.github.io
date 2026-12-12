@@ -1,7 +1,16 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, EnvelopeSimple, GithubLogo, LinkedinLogo } from "@phosphor-icons/react";
+import {
+  ArrowDown,
+  ArrowRight,
+  ArrowUpRight,
+  DownloadSimple,
+  EnvelopeSimple,
+  GithubLogo,
+  LinkedinLogo,
+} from "@phosphor-icons/react";
 import { Link } from "react-router-dom";
 import { DemoLink } from "../components/DemoLink";
 import { Reveal } from "../components/Reveal";
+import { StackLogos } from "../components/StackLogos";
 import { useTitle } from "../lib/useTitle";
 import {
   caseStudies,
@@ -72,9 +81,9 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
   return (
     <main>
       <section className="shell pt-12 pb-14 md:pt-20 md:pb-24">
-        <div className="grid gap-10 md:grid-cols-12 md:items-start md:gap-8">
+        <div className="grid gap-10 md:grid-cols-12 md:items-center md:gap-8">
           <div className="md:col-span-7">
-            <h1 className="text-[clamp(2.25rem,4.4vw,3.4rem)] leading-[1.02] tracking-[-0.035em]">
+            <h1 className="text-[clamp(2.5rem,5vw,4.1rem)] leading-[1.02] tracking-[-0.035em]">
               Front-end for <span className="text-accent">AI</span> and data products.
             </h1>
             <p className="mt-6 max-w-[46ch] text-base leading-relaxed text-muted md:text-lg">
@@ -87,9 +96,14 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
                 View work
                 <ArrowDown size={15} weight="regular" />
               </a>
-              <Link to="/cv" className="btn btn-secondary">
-                Read CV
-              </Link>
+              <a
+                href="/cv/muhamad-irfan-afriyansyah-cv.pdf"
+                download
+                className="btn btn-secondary"
+              >
+                <DownloadSimple size={15} weight="regular" />
+                Download CV
+              </a>
             </div>
           </div>
 
@@ -138,6 +152,10 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
           <p className="max-w-[32ch] text-[clamp(1.55rem,3.2vw,2.5rem)] leading-[1.22] tracking-[-0.025em] md:max-w-[36ch]">
             I prefer quiet interfaces: one primary action, visible state, and nothing competing for
             attention.
+          </p>
+          <p className="mt-6 max-w-[56ch] text-base leading-relaxed text-muted">
+            I came to front-end through data and machine learning, where messy states are normal.
+            That is why empty, loading, and error states get the same attention as the happy path.
           </p>
         </Reveal>
 
@@ -196,6 +214,10 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
           <h2 className="text-[clamp(1.5rem,2.6vw,2rem)] leading-[1.1] tracking-[-0.03em]">
             Toolbox
           </h2>
+          <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-4 border-y border-line py-5">
+            <p className="meta">core stack</p>
+            <StackLogos />
+          </div>
           <div className="mt-8 grid gap-x-10 gap-y-8 md:grid-cols-2">
             {skills.map((group) => (
               <div key={group.label}>

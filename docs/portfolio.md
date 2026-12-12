@@ -20,6 +20,7 @@ React 19, TypeScript, Tailwind CSS v4, Vite. No UI kit, no motion library, no ru
 ## Decisions
 
 - One accent color, one radius system (zero), one sans family. No decorative gradients.
+- Tech marks are monochrome Simple Icons paths. The stack strip carries a single label, not labels under every logo.
 - Theme is a class on `<html>`, set before first paint by a small script, then persisted in `localStorage`.
 - Scroll reveals are CSS transitions driven by one `IntersectionObserver`. `prefers-reduced-motion` disables them.
 - Routes are lazy-loaded. The home route does not ship the CV, demo, or case-study code.
@@ -38,15 +39,15 @@ Measured on the live site, Lighthouse mobile preset, Edge headless, Dec 2026:
 
 | Metric | Value |
 | --- | --- |
-| Performance | 99 |
+| Performance | 98 |
 | Accessibility | 100 |
 | Best practices | 100 |
 | SEO | 100 |
-| LCP | 1.9 s |
+| LCP | 2.0 s |
 | CLS | 0 |
-| TBT | 90 ms |
-| Main JS | 97.5 kB gzip |
-| Total transfer | 790 KiB |
+| TBT | 120 ms |
+| Main JS | 102.7 kB gzip |
+| Total transfer | 795 KiB |
 
 Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and command menu, light and dark themes, print preview.
 
