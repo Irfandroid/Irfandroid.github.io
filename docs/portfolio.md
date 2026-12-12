@@ -43,9 +43,9 @@ Measured on the live site, Lighthouse mobile preset, Edge headless, Dec 2026:
 | Accessibility | 100 |
 | Best practices | 100 |
 | SEO | 100 |
-| LCP | 2.0 s |
+| LCP | 1.6 s |
 | CLS | 0 |
-| TBT | 120 ms |
+| TBT | 160 ms |
 | Main JS | 102.7 kB gzip |
 | Total transfer | 795 KiB |
 
