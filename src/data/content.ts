@@ -99,7 +99,7 @@ export const caseStudies: CaseStudy[] = [
     role: "Front-end, design, content",
     stack: "React, TypeScript, Tailwind v4, Vite",
     summary:
-      "The site you are reading: two themes, a command menu, a print-ready CV, and motion that can be switched off.",
+      "The site you are reading: two themes, a command menu, a print-ready CV, and scroll reveals that can be switched off.",
     problem:
       "Most developer portfolios are a list of technologies. I wanted the site itself to be the evidence, not the place where evidence is described.",
     build:
