@@ -41,7 +41,11 @@ npm run preview  # serve the build
 
 ## Source links
 
-Dataset Explorer and Songket GAN link to public repositories. Motif Explorer, Component Lab, and this portfolio are built here; their source links stay empty until this repository is published. Do not add a link before it resolves.
+- This site: [Irfandroid/Irfandroid.github.io](https://github.com/Irfandroid/Irfandroid.github.io)
+- Dataset Explorer: [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis)
+- Songket GAN: [Irfandroid/songketgan](https://github.com/Irfandroid/songketgan)
+
+Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 
 ## Images
 

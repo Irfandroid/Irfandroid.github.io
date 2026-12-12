@@ -57,6 +57,9 @@ export function CV() {
           <a href={profile.linkedin} target="_blank" rel="noreferrer" className="link-quiet">
             {profile.linkedinLabel}
           </a>
+          <a href={profile.portfolio} target="_blank" rel="noreferrer" className="link-quiet">
+            {profile.portfolioLabel}
+          </a>
         </div>
       </header>
 

@@ -52,6 +52,5 @@ Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and c
 
 ## Known limits
 
-- No deployed URL yet. Source links appear once this repo is public.
-- Case-study results are qualitative. There are no user or traffic numbers to claim.
+- None of the case studies has user or traffic numbers. Results are technical, not commercial.
 - Open Graph uses the same text everywhere; no per-route metadata.

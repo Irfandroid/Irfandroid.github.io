@@ -25,6 +25,8 @@ export const profile = {
   githubLabel: "github.com/Irfandroid",
   linkedin: "https://linkedin.com/in/muhirfanaf",
   linkedinLabel: "linkedin.com/in/muhirfanaf",
+  portfolio: "https://irfandroid.github.io",
+  portfolioLabel: "irfandroid.github.io",
 };
 
 export const caseStudies: CaseStudy[] = [
@@ -46,6 +48,8 @@ export const caseStudies: CaseStudy[] = [
     alt: "Motif Explorer gallery with search, filters, and a grid of songket motifs",
     heroImage: "/img/case-motif.jpg",
     demo: "/demos/motif-explorer",
+    source:
+      "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/MotifExplorer.tsx",
   },
   {
     slug: "components",
@@ -65,6 +69,8 @@ export const caseStudies: CaseStudy[] = [
     alt: "Component lab with counter buttons, an email field, and a notification switch",
     heroImage: "/img/case-components.jpg",
     demo: "/demos/components",
+    source:
+      "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Komponen.tsx",
   },
   {
     slug: "dataset-explorer",
@@ -102,6 +108,7 @@ export const caseStudies: CaseStudy[] = [
       "No UI kit, no icon font, and no runtime data fetching. Every project has a case study, and three can be tried in place.",
     image: "/img/work-portfolio.webp",
     alt: "Notebook with interface wireframes and two pens on a desk",
+    source: "https://github.com/Irfandroid/Irfandroid.github.io",
   },
 ];
 
