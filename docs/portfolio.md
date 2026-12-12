@@ -34,7 +34,7 @@ npm run check   # no em/en dashes; every /img reference exists
 npm run build   # tsc + vite
 ```
 
-Measured on the production build, Lighthouse mobile preset, Edge headless, Dec 2026:
+Measured on the live site, Lighthouse mobile preset, Edge headless, Dec 2026:
 
 | Metric | Value |
 | --- | --- |
@@ -42,11 +42,11 @@ Measured on the production build, Lighthouse mobile preset, Edge headless, Dec 2
 | Accessibility | 100 |
 | Best practices | 100 |
 | SEO | 100 |
-| LCP | 2.0 s |
+| LCP | 1.9 s |
 | CLS | 0 |
-| TBT | 70 ms |
+| TBT | 90 ms |
 | Main JS | 97.5 kB gzip |
-| Total transfer | 789 KiB |
+| Total transfer | 790 KiB |
 
 Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and command menu, light and dark themes, print preview.
 
