@@ -1,6 +1,6 @@
 # Portfolio site
 
-Live at the repo root when deployed. This document covers the build, not the resume.
+Live at [https://irfandroid.github.io](https://irfandroid.github.io). This document covers the build, not the resume.
 
 ## Stack
 
@@ -52,5 +52,6 @@ Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and c
 
 ## Known limits
 
+- Deep routes return HTTP 404 on GitHub Pages even though `404.html` renders the app. Direct links work for people, not for crawlers. A host with SPA rewrites fixes this.
 - None of the case studies has user or traffic numbers. Results are technical, not commercial.
 - Open Graph uses the same text everywhere; no per-route metadata.

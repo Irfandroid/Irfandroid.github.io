@@ -47,6 +47,18 @@ npm run preview  # serve the build
 
 Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 
+## Deploy
+
+The live site is served from the `gh-pages` branch of the same repository.
+
+```bash
+npm run build:pages
+```
+
+Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so deep routes render the app on GitHub Pages, and `.nojekyll` so the assets folder is served.
+
+`vercel.json` is included for a host with real SPA rewrites. The dataset explorer is a static subfolder at `public/demos/dataset-explorer/index.html`.
+
 ## Images
 
 - `hero-keyboard` and `work-portfolio`: CC0 photography via Openverse.
@@ -56,4 +68,10 @@ Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 
 ## Deploy
 
-Static single-page app with a rewrite to `index.html`. `vercel.json` is included. The dataset explorer is a static subfolder and must be served from `public/demos/dataset-explorer/index.html`.
+```bash
+npm run build:pages
+```
+
+Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so deep routes render the app on GitHub Pages, and `.nojekyll` so the assets folder is served.
+
+`vercel.json` is included for a host with real SPA rewrites. The dataset explorer is a static subfolder at `public/demos/dataset-explorer/index.html`.
