@@ -48,9 +48,9 @@ Measured on the live site, Lighthouse mobile preset, Edge headless, Dec 2026:
 | SEO | 100 |
 | LCP | 1.6 s |
 | CLS | 0 |
-| TBT | 160 ms |
-| Main JS | 102.7 kB gzip |
-| Total transfer | 795 KiB |
+| TBT | 140 ms |
+| Main JS | 104.7 kB gzip |
+| Total transfer | 797 KiB |
 
 Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and command menu, light and dark themes, print preview.
 

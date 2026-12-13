@@ -35,8 +35,8 @@ npm run preview  # serve the build
 
 ## Evidence
 
-- Lighthouse mobile on the live site, December 2026: 98 performance, 100 accessibility, 100 best practices, 100 SEO. LCP 1.6 s, CLS 0, TBT 160 ms.
-- Main app bundle: 102.7 kB gzip. Routes are lazy-loaded.
+- Lighthouse mobile on the live site, December 2026: 98 performance, 100 accessibility, 100 best practices, 100 SEO. LCP 1.6 s, CLS 0, TBT 140 ms.
+- Main app bundle: 104.7 kB gzip. Routes are lazy-loaded.
 - No motion library. Scroll reveals are CSS transitions and respect `prefers-reduced-motion`.
 - Dataset Explorer is the original MIT project from [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis), copied into `public/demos/dataset-explorer`. Its sample data is synthetic.
 - Motif Explorer uses the thesis dataset: 10 GAN outputs and 8 photos.

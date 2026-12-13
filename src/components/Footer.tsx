@@ -39,7 +39,7 @@ export function Footer() {
             React, TypeScript, Tailwind CSS, and Vite. Fonts self-hosted and preloaded. Phosphor
             icons. CC0 photography. No UI kit and no runtime data fetching. Scroll reveals are CSS
             only. The CV page ships with print styles. Mobile Lighthouse in Dec 2026: 98
-            performance, 100 accessibility, 100 best practices, 100 SEO, with a 102.7 kB gzip app
+            performance, 100 accessibility, 100 best practices, 100 SEO, with a 104.7 kB gzip app
             bundle.
           </p>
         </details>
