@@ -227,7 +227,7 @@
 @media print {
   @page {
     size: A4;
-    margin: 10mm;
+    margin: 14mm 16mm;
   }
 
   html,
@@ -260,21 +260,29 @@
   }
 
   .cv-page h1 {
-    font-size: 21pt !important;
-    line-height: 1.05;
-    margin-top: 2mm !important;
+    order: -1;
+    font-size: 18pt !important;
+    font-weight: 700 !important;
+    line-height: 1.1;
+    letter-spacing: 0.02em !important;
+    text-transform: uppercase;
+    margin-top: 0 !important;
   }
 
   .cv-page h2 {
-    font-size: 10pt !important;
+    width: fit-content;
+    font-size: 9.5pt !important;
     font-weight: 700 !important;
     color: #111 !important;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 2px;
     margin-bottom: 1.5mm;
     break-after: avoid;
   }
 
   .cv-page h3 {
-    font-size: 10pt !important;
+    font-size: 9.5pt !important;
   }
 
   .cv-page p,
@@ -283,19 +291,50 @@
   .cv-page a,
   .cv-page span {
     font-size: 9pt !important;
-    line-height: 1.45 !important;
+    line-height: 1.38 !important;
   }
 
   .cv-page .meta {
-    color: #333 !important;
+    color: #111 !important;
   }
 
+  .cv-page .cv-aside dt {
+    text-transform: capitalize;
+    font-weight: 600 !important;
+  }
+
+  /* Plain header: centered name, contact line, justified summary. */
   .cv-page header {
-    padding-bottom: 4mm !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    border: 0 !important;
+    padding-bottom: 2mm !important;
   }
 
   .cv-page header p {
     font-size: 9pt !important;
+  }
+
+  .cv-page header p:nth-of-type(2) {
+    text-align: justify;
+    margin-top: 3mm !important;
+  }
+
+  .cv-page header div {
+    justify-content: center !important;
+    margin-top: 2.5mm !important;
+  }
+
+  .cv-page header svg {
+    display: none !important;
+  }
+
+  .cv-page header,
+  .cv-entry,
+  .cv-aside li {
+    border: 0 !important;
   }
 
   /* Single column: ATS parsers read a clean top-to-bottom order. */

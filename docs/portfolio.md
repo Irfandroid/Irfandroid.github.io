@@ -30,7 +30,7 @@ React 19, TypeScript, Tailwind CSS v4, Vite. No UI kit, no motion library, no ru
 - Routes are lazy-loaded. The home route does not ship the CV, demo, or case-study code.
 - Fonts are two latin woff2 files, self-hosted and preloaded. No font CDN.
 - The command menu is a combobox with arrow keys, Enter, Escape, and focus restore.
-- The CV has `@media print` styles and is the only page with no site nav. Print switches the two-column screen layout to a single A4 column in Arial with plain section headings so ATS parsers read it in order.
+- The CV has `@media print` styles and is the only page with no site nav. Print switches the two-column screen layout to a single A4 column in Arial with a centered header and uppercase underlined section headings so ATS parsers read it in order.
 
 ## Verification
 

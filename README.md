@@ -62,7 +62,7 @@ Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf="public\cv\muhamad-irfan-afriyansyah-cv.pdf" "http://localhost:4173/cv"
 ```
 
-The screen keeps the two-column layout. Print CSS switches to one column, Arial, plain headings, and a top-to-bottom order so ATS parsers read it cleanly. The page is A4 and two pages.
+The screen keeps the two-column layout. Print CSS switches to one column in Arial with a centered header, uppercase underlined section headings, and no rules or icons, so ATS parsers read it cleanly. The page is A4 and two pages.
 
 ## Deploy
 
