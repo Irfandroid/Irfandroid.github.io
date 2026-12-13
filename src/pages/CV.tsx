@@ -32,7 +32,7 @@ export function CV() {
             Print
           </button>
           <a
-            href="/cv/muhamad-irfan-afriyansyah-cv.pdf"
+            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=3"
             download
             className="btn btn-primary"
           >

@@ -110,7 +110,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
                 <ArrowDown size={15} weight="regular" />
               </a>
               <a
-                href="/cv/muhamad-irfan-afriyansyah-cv.pdf"
+                href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=3"
                 download
                 className="btn btn-secondary"
               >
