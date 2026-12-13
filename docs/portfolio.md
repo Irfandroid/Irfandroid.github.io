@@ -60,6 +60,6 @@ Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and c
 
 ## Known limits
 
-- Deep routes return HTTP 404 on GitHub Pages even though `404.html` renders the app. Direct links work for people, not for crawlers. A host with SPA rewrites fixes this.
+- GitHub Pages has no rewrites, so `build-pages.mjs` writes an `index.html` entry for each SPA route. Direct links return 200, with a trailing-slash redirect on the canonical path.
 - None of the case studies has user or traffic numbers. Results are technical, not commercial.
 - Open Graph uses the same text everywhere; no per-route metadata.
