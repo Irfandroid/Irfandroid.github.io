@@ -270,14 +270,14 @@
   }
 
   .cv-page h2 {
-    width: fit-content;
+    width: 100%;
     font-size: 9.5pt !important;
     font-weight: 700 !important;
     color: #111 !important;
     text-transform: uppercase;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-    margin-bottom: 1.5mm;
+    border-bottom: 1px solid #111;
+    padding-bottom: 0.8mm;
+    margin-bottom: 2mm;
     break-after: avoid;
   }
 
@@ -324,7 +324,14 @@
 
   .cv-page header div {
     justify-content: center !important;
+    column-gap: 0 !important;
+    row-gap: 1mm !important;
     margin-top: 2.5mm !important;
+  }
+
+  .cv-page header div > * + *::before {
+    content: "|";
+    margin: 0 2mm;
   }
 
   .cv-page header svg {

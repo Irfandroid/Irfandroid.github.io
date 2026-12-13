@@ -49,7 +49,8 @@ export function CV() {
         </h1>
         <p className="mt-5 max-w-[68ch] text-[15px] leading-relaxed text-muted">
           Front-end developer with a BSc in Computer Science and two years of experience across data
-          and machine learning. I build web interfaces with React, TypeScript, and CSS, including
+          and machine learning. I build web interfaces with{" "}
+          <strong className="font-semibold text-ink">React, TypeScript, and CSS</strong>, including
           data tools, static pages, and this portfolio. Comfortable with real datasets,
           documentation, and evaluating results.
         </p>
@@ -79,12 +80,13 @@ export function CV() {
               {experience.map((job) => (
                 <article key={`${job.role}-${job.org}`} className="cv-entry border-t border-line pt-5">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                    <h3 className="text-[15px] font-semibold tracking-[-0.01em]">{job.role}</h3>
+                    <h3 className="text-[15px] font-semibold tracking-[-0.01em]">{job.org}</h3>
+                    <span className="meta">{job.place}</span>
+                  </div>
+                  <div className="mt-1 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <p className="text-sm italic text-muted">{job.role}</p>
                     <span className="meta">{job.period}</span>
                   </div>
-                  <p className="mt-1 text-sm text-muted">
-                    {job.org}, {job.place}
-                  </p>
                   <ul className="mt-3 space-y-1.5 pl-4 text-sm leading-relaxed text-muted">
                     {job.points.map((point) => (
                       <li key={point} className="list-disc">
