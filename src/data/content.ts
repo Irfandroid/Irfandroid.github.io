@@ -165,8 +165,9 @@ export const cvProjects = [
     year: "2026",
     stack: "React, TypeScript, CSS",
     summary:
-      "Seed-to-token palette lab with ten steps, light and dark themes, WCAG contrast checks, and CSS copy.",
+      "Seed-to-token palette lab with ten steps, WCAG contrast checks, and CSS copy.",
     href: "/demos/tint",
+    repo: "https://github.com/Irfandroid/tint",
   },
   {
     slug: "loom",
@@ -174,8 +175,9 @@ export const cvProjects = [
     year: "2026",
     stack: "React, TypeScript, CSS",
     summary:
-      "Concept storefront with a persistent cart, quantity controls, empty state, and a focus-trapped cart drawer.",
+      "Concept storefront with a persistent cart, quantity controls, and a focus-trapped drawer.",
     href: "/demos/loom",
+    repo: "https://github.com/Irfandroid/loom",
   },
   {
     slug: "brief",
@@ -185,6 +187,7 @@ export const cvProjects = [
     summary:
       "Four-step project brief with inline validation, a review, draft recovery, and a local success state.",
     href: "/demos/brief",
+    repo: "https://github.com/Irfandroid/brief",
   },
   {
     slug: "motif-explorer",
@@ -194,6 +197,7 @@ export const cvProjects = [
     summary:
       "Searchable gallery for 10 GAN outputs and 8 dataset photos, with filters, a keyboard dialog, and empty states.",
     href: "/demos/motif-explorer",
+    repo: "https://github.com/Irfandroid/motif-explorer",
   },
   {
     slug: "dataset-explorer",
@@ -203,6 +207,7 @@ export const cvProjects = [
     summary:
       "Client-side CSV and TSV explorer with type inference, charts, and a 420-row sample. No framework and no dependencies.",
     href: "/demos/dataset-explorer/index.html",
+    repo: "https://github.com/Irfandroid/dataset-analis",
   },
 ];
 

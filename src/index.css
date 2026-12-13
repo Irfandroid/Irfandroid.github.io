@@ -285,6 +285,10 @@
     font-size: 9.5pt !important;
   }
 
+  .cv-page .cv-entry p {
+    max-width: none !important;
+  }
+
   .cv-page p,
   .cv-page li,
   .cv-page dd,

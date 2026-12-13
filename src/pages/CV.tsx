@@ -36,7 +36,7 @@ export function CV() {
             Print
           </button>
           <a
-            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=4"
+            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=5"
             download
             className="btn btn-primary"
           >
@@ -120,20 +120,28 @@ export function CV() {
                     </h3>
                     <span className="meta">{project.year}</span>
                   </div>
-                  <div className="mt-1 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
-                    <p className="meta">{project.stack}</p>
-                    {project.href ? (
-                      <a
-                        href={projectUrl(project.href)}
-                        className="text-xs text-muted link-quiet underline decoration-line underline-offset-2"
-                      >
-                        {projectUrl(project.href).replace(/^https?:\/\//, "")}
-                      </a>
-                    ) : null}
-                  </div>
+                  <p className="meta mt-1">{project.stack}</p>
                   <p className="mt-2 max-w-[62ch] text-sm leading-relaxed text-muted">
                     {project.summary}
                   </p>
+                  <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
+                    {project.href ? (
+                      <a
+                        href={projectUrl(project.href)}
+                        className="link-quiet underline decoration-line underline-offset-2"
+                      >
+                        Live: {projectUrl(project.href).replace(/^https?:\/\//, "")}
+                      </a>
+                    ) : null}
+                    {project.repo ? (
+                      <a
+                        href={project.repo}
+                        className="link-quiet underline decoration-line underline-offset-2"
+                      >
+                        Code: {project.repo.replace(/^https?:\/\//, "")}
+                      </a>
+                    ) : null}
+                  </div>
                 </article>
               ))}
             </div>
