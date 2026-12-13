@@ -1,6 +1,6 @@
 # Portfolio: Muhamad Irfan Afriyansyah
 
-Front-end developer portfolio: four case studies, three live demos, a command menu, and a print-ready CV.
+Front-end developer portfolio: five case studies, four live demos, a command menu, and a print-ready CV.
 
 ## Run
 
@@ -9,6 +9,7 @@ npm install
 npm run dev      # local
 npm run build    # typecheck + production build
 npm run check    # no em dashes, all /img references exist
+npm run test:palette  # palette math and contrast checks
 npm run preview  # serve the build
 ```
 
@@ -20,12 +21,14 @@ npm run preview  # serve the build
 | `/work/:slug` | Case study: problem, build, result, links |
 | `/demos/motif-explorer` | 18 songket motifs with search, filters, keyboard dialog |
 | `/demos/components` | Buttons, field, switch, segmented control, streaming answer panel |
+| `/demos/tint` | Seed-to-token palette lab with contrast checks |
 | `/demos/dataset-explorer/index.html` | Original static CSV/TSV explorer |
 | `/cv` | CV with print styles and a direct PDF download |
 
 ## Project docs
 
 - [Portfolio architecture](docs/portfolio.md)
+- [Tint](docs/tint.md)
 - [Motif Explorer](docs/motif-explorer.md)
 - [Component Lab](docs/component-lab.md)
 - [Dataset Explorer](docs/dataset-explorer.md)
@@ -73,5 +76,6 @@ Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so
 
 - `hero-keyboard` and `work-portfolio`: CC0 photography via Openverse.
 - `work-motif`, `case-motif`, `work-komponen`, `case-components`: screenshots of this site.
+- `case-tint`: screenshot of the Tint tool with the Clay seed.
 - `work-dataset`, `case-dataset`: screenshots of the dataset explorer.
 - Fonts: Geist and Geist Mono, SIL OFL, self-hosted in `public/fonts`.

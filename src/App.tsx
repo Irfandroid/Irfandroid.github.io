@@ -16,6 +16,7 @@ const MotifExplorer = lazy(() =>
 const Komponen = lazy(() =>
   import("./pages/Komponen").then((module) => ({ default: module.Komponen })),
 );
+const Tint = lazy(() => import("./pages/Tint").then((module) => ({ default: module.Tint })));
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -86,6 +87,14 @@ export default function App() {
           element={
             <Shell onOpenPalette={openPalette}>
               <Komponen />
+            </Shell>
+          }
+        />
+        <Route
+          path="/demos/tint"
+          element={
+            <Shell onOpenPalette={openPalette}>
+              <Tint />
             </Shell>
           }
         />

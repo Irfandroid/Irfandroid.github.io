@@ -11,6 +11,7 @@ import { Link } from "react-router-dom";
 import { DemoLink } from "../components/DemoLink";
 import { Reveal } from "../components/Reveal";
 import { StackLogos } from "../components/StackLogos";
+import { makePalette } from "../lib/palette";
 import { useTitle } from "../lib/useTitle";
 import {
   caseStudies,
@@ -77,6 +78,9 @@ function ProjectCard({ study, index }: { study: CaseStudy; index: number }) {
 export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
   useTitle("Muhamad Irfan Afriyansyah - Front-End Developer");
   const demos = caseStudies.filter((study) => study.demo);
+  const featured = caseStudies.find((study) => study.slug === "tint");
+  const work = caseStudies.filter((study) => study.slug !== "tint");
+  const featuredPalette = makePalette(featured?.seed ?? "#B4552D");
 
   return (
     <main>
@@ -124,18 +128,75 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
         </div>
       </section>
 
+      {featured ? (
+        <section
+          id="featured"
+          className="border-y border-line"
+          style={{ backgroundColor: featuredPalette.scale[8].hex }}
+        >
+          <div className="shell grid gap-10 py-14 md:grid-cols-12 md:items-center md:py-20">
+            <div className="md:col-span-5">
+              <p className="meta text-[#FAF7F4]/75">Featured project</p>
+              <h2 className="mt-3 text-[clamp(1.8rem,3.2vw,2.6rem)] leading-[1.04] tracking-[-0.03em] text-[#FAF7F4]">
+                {featured.title}
+              </h2>
+              <p className="mt-3 max-w-[44ch] text-base leading-relaxed text-[#FAF7F4]/75">
+                {featured.summary}
+              </p>
+              <p className="meta mt-3 text-[#FAF7F4]/75">{featured.stack}</p>
+              <div className="mt-6 flex flex-wrap items-center gap-4">
+                <DemoLink
+                  href={featured.demo!}
+                  className="btn bg-[#FAF7F4] text-[#1B120D] hover:bg-white"
+                >
+                  Open the tool
+                  <ArrowUpRight size={15} weight="regular" />
+                </DemoLink>
+                <Link
+                  to={`/work/${featured.slug}`}
+                  className="text-sm text-[#FAF7F4]/75 underline decoration-[#FAF7F4]/30 underline-offset-4 transition-colors duration-150 ease-out hover:text-[#FAF7F4]"
+                >
+                  Case study
+                </Link>
+              </div>
+            </div>
+
+            <div className="md:col-span-7">
+              <DemoLink
+                href={featured.demo!}
+                className="block border border-[#FAF7F4]/25 bg-[#FAF7F4] text-[#17110E]"
+              >
+                <div className="grid grid-cols-5 gap-px bg-[#17110E]/10 sm:grid-cols-10">
+                  {featuredPalette.scale.map((swatch) => (
+                    <span
+                      key={swatch.step}
+                      className="h-16 md:h-24"
+                      style={{ backgroundColor: swatch.hex }}
+                    />
+                  ))}
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+                  <span className="meta">Seed {featuredPalette.seed}</span>
+                  <span className="meta">10 steps, WCAG checked</span>
+                </div>
+              </DemoLink>
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       <section id="work" className="shell scroll-mt-20 pb-16 md:pb-24">
         <Reveal>
           <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.05] tracking-[-0.03em]">
             Selected work
           </h2>
           <p className="mt-3 max-w-[54ch] text-base leading-relaxed text-muted">
-            Four builds, three you can try in place. Each title opens a short case study.
+            Four more builds, three you can try in place. Each title opens a short case study.
           </p>
         </Reveal>
 
         <div className="mt-10 grid gap-x-6 gap-y-12 md:mt-12 md:grid-cols-12">
-          {caseStudies.map((study, index) => (
+          {work.map((study, index) => (
             <Reveal
               key={study.slug}
               delay={(index % 2) * 0.06}
@@ -178,7 +239,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
               Playground
             </h2>
             <p className="mt-3 max-w-[46ch] text-base leading-relaxed text-muted">
-              Three live builds. Two use this site's components; one is a standalone client-side app.
+              Four live builds. Three use this site's components; one is a standalone client-side app.
               Try them, then read how they were made.
             </p>
             <button type="button" onClick={onOpenPalette} className="btn btn-secondary mt-6">

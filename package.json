@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "build:pages": "npm run build && node scripts/build-pages.mjs",
     "preview": "vite preview",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "test:palette": "node --experimental-strip-types scripts/palette-check.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

@@ -13,6 +13,7 @@ export type CaseStudy = {
   heroImage?: string;
   demo?: string;
   source?: string;
+  seed?: string;
 };
 
 export const profile = {
@@ -30,6 +31,26 @@ export const profile = {
 };
 
 export const caseStudies: CaseStudy[] = [
+  {
+    slug: "tint",
+    title: "Tint",
+    year: "2026",
+    role: "Front-end, color tooling",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A palette lab: one seed color becomes a ten-step scale, light and dark tokens, and a contrast report.",
+    problem:
+      "Teams pick a brand color and then invent tints by hand. The result rarely survives both themes or a real contrast check.",
+    build:
+      "The seed is converted to HSL, expanded into ten steps, and used to tint the neutrals. Light and dark roles are mapped, WCAG contrast is computed for every preview pair, and Copy exports :root and .dark variables.",
+    result:
+      "Everything is deterministic and client-side. Change the seed and the scale, tokens, preview, and contrast ratios move together; the palette math is tested against four presets.",
+    image: "/img/case-tint.jpg",
+    alt: "Tint palette lab with a clay seed, ten color steps, and a component preview",
+    demo: "/demos/tint",
+    source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Tint.tsx",
+    seed: "#B4552D",
+  },
   {
     slug: "motif-explorer",
     title: "Motif Explorer",
@@ -105,7 +126,7 @@ export const caseStudies: CaseStudy[] = [
     build:
       "A static React build with CSS variables for theming, a Cmd+K palette with keyboard navigation, and print styles for the CV. Scroll reveals are CSS transitions and respect prefers-reduced-motion.",
     result:
-      "No UI kit, no icon font, and no runtime data fetching. Every project has a case study, and three can be tried in place.",
+      "No UI kit, no icon font, and no runtime data fetching. Every project has a case study, and four can be tried in place.",
     image: "/img/work-portfolio.webp",
     alt: "Notebook with interface wireframes and two pens on a desk",
     source: "https://github.com/Irfandroid/Irfandroid.github.io",
@@ -113,6 +134,15 @@ export const caseStudies: CaseStudy[] = [
 ];
 
 export const cvProjects = [
+  {
+    slug: "tint",
+    title: "Tint",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Seed-to-token palette lab with ten steps, light and dark themes, WCAG contrast checks, and CSS copy.",
+    href: "/demos/tint",
+  },
   {
     slug: "motif-explorer",
     title: "Motif Explorer",
@@ -139,15 +169,6 @@ export const cvProjects = [
     summary:
       "Client-side CSV and TSV explorer with type inference, charts, and a 420-row sample. No framework and no dependencies.",
     href: "/demos/dataset-explorer/index.html",
-  },
-  {
-    slug: "qalbu-rag",
-    title: "qalbu-rag",
-    year: "2026",
-    stack: "FastAPI, Supabase pgvector, Gemini",
-    summary:
-      "Question-answer interface that always shows its sources, with retrieval in Supabase pgvector and deterministic safety checks before output.",
-    href: "https://github.com/Irfandroid/qalbu-rag",
   },
   {
     slug: "songket-gan",

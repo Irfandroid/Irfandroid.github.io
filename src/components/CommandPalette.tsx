@@ -30,6 +30,12 @@ export function CommandPalette({
       { id: "work", label: "View selected work", hint: "Home", run: () => navigate("/#work") },
       { id: "cv", label: "Read the CV", hint: "Page", run: () => navigate("/cv") },
       {
+        id: "tint",
+        label: "Tint palette lab",
+        hint: "Live tool",
+        run: () => navigate("/demos/tint"),
+      },
+      {
         id: "motif",
         label: "Motif Explorer",
         hint: "Live demo",
