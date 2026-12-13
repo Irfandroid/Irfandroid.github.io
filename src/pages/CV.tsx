@@ -172,21 +172,6 @@ export function CV() {
               ))}
             </ul>
           </section>
-
-          <section>
-            <SectionTitle>Languages</SectionTitle>
-            <ul className="mt-5 space-y-2 text-sm">
-              <li>Indonesian, native</li>
-              <li>English, professional</li>
-            </ul>
-          </section>
-
-          <section>
-            <SectionTitle>Availability</SectionTitle>
-            <p className="mt-5 text-sm leading-relaxed text-muted">
-              On-site Jabodetabek, hybrid, or remote. 30-day notice.
-            </p>
-          </section>
         </aside>
       </div>
     </main>
