@@ -83,6 +83,27 @@ export function CaseStudyPage() {
         ))}
       </div>
 
+      {study.links?.length ? (
+        <section className="grid gap-2 border-t border-line py-6 md:grid-cols-12 md:gap-8 md:py-8">
+          <h2 className="meta md:col-span-3 md:pt-1">Repositories</h2>
+          <ul className="grid gap-x-6 gap-y-2 md:col-span-8 md:grid-cols-2">
+            {study.links.map((link) => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm link-quiet"
+                >
+                  {link.label}
+                  <ArrowUpRight size={13} weight="regular" className="text-muted" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
       {next ? (
         <nav aria-label="Next case study" className="mt-10 border-t border-line pt-6">
           <Link to={`/work/${next.slug}`} className="group flex items-baseline justify-between gap-4">

@@ -13,6 +13,7 @@ export type CaseStudy = {
   heroImage?: string;
   demo?: string;
   source?: string;
+  links?: { label: string; href: string }[];
   seed?: string;
   color?: boolean;
 };
@@ -60,17 +61,31 @@ export const caseStudies: CaseStudy[] = [
     stack:
       "Python, LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK, PyTorch",
     summary:
-      "Twelve AI projects in one tested monorepo: AutoML, agents, MCP, agentic RAG, distributed training, and production guards.",
+      "Twelve AI projects, each in its own repository with a web app: AutoML, agents, MCP, agentic RAG, distributed training, and production guards.",
     problem:
       "AI portfolio projects usually stop at a notebook or a happy-path demo. The hard parts are the ones that decide whether a system can ship: verification, failure paths, evaluation, and a test suite that runs without a paid API key.",
     build:
-      "One repository with twelve self-contained projects and a shared labkit: a deterministic OpenAI-compatible server, JSONL tracing, guardrails, and a golden-case eval runner. Agent projects use the real frameworks (LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK) against the local endpoint. Classic ML projects keep their metrics, thresholds, and reason codes in checked-in reports.",
+      "Twelve standalone repositories, each with its own FastAPI page, tests, and README. A shared labkit supplies a deterministic OpenAI-compatible server, JSONL tracing, guardrails, and a golden-case eval runner. Agent projects use the real frameworks (LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK) against the local endpoint. Classic ML projects keep their metrics, thresholds, and reason codes in checked-in reports.",
     result:
-      "40 tests pass, 1 is skipped outside the CrewAI environment. Credit approval reaches 0.892 test AUC with a 7.9% rejected rate at 80% capacity; the guardrail suite passes 11 of 11 cases at a 2.77 ms median; two-process PyTorch training reports identical weight checksums at 2,010 samples per second.",
+      "68 tests pass across the twelve repositories, including one web-app test per project. Credit approval reaches 0.892 test AUC with a 7.9% rejected rate at 80% capacity; the guardrail suite passes 11 of 11 cases at a 2.77 ms median; two-process PyTorch training reports identical weight checksums at 2,010 samples per second.",
     image: "/img/work-ai-lab.jpg",
     alt: "AI Portfolio Lab dashboard with twelve projects, four result metrics, and pass states",
     heroImage: "/img/case-ai-lab.jpg",
     source: "https://github.com/Irfandroid/ai-portfolio-lab",
+    links: [
+      { label: "01 Blood AutoML", href: "https://github.com/Irfandroid/ai-lab-blood-donation" },
+      { label: "02 Credit approval", href: "https://github.com/Irfandroid/ai-lab-credit-approval" },
+      { label: "03 Stock enrichment", href: "https://github.com/Irfandroid/ai-lab-stock-enrichment" },
+      { label: "04 LangGraph agent", href: "https://github.com/Irfandroid/ai-lab-langgraph-agent" },
+      { label: "05 Agentic RAG", href: "https://github.com/Irfandroid/ai-lab-agentic-rag" },
+      { label: "06 MCP server", href: "https://github.com/Irfandroid/ai-lab-mcp-server" },
+      { label: "07 OpenAI Agents", href: "https://github.com/Irfandroid/ai-lab-openai-agents" },
+      { label: "08 CrewAI", href: "https://github.com/Irfandroid/ai-lab-crewai" },
+      { label: "09 smolagents", href: "https://github.com/Irfandroid/ai-lab-smolagents" },
+      { label: "10 PyTorch DDP", href: "https://github.com/Irfandroid/ai-lab-pytorch-ddp" },
+      { label: "11 Production guards", href: "https://github.com/Irfandroid/ai-lab-production-guards" },
+      { label: "12 Google ADK", href: "https://github.com/Irfandroid/ai-lab-google-adk" },
+    ],
     color: true,
   },
   {
@@ -292,7 +307,7 @@ export const cvProjects = [
     stack:
       "Python, LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK, PyTorch",
     summary:
-      "Twelve tested AI projects: AutoML, LangGraph and CrewAI agents, agentic RAG with citations, an MCP server, distributed training, and a guardrail plus eval layer. 40 tests run offline against a local model server.",
+      "Twelve tested AI projects, each in its own repository with a web app: AutoML, LangGraph and CrewAI agents, agentic RAG with citations, an MCP server, distributed training, and a guardrail plus eval layer. 68 tests run offline against local model servers.",
     href: "",
     repo: "https://github.com/Irfandroid/ai-portfolio-lab",
   },
