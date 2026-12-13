@@ -19,7 +19,6 @@ npm run preview  # serve the build
 | --- | --- |
 | `/` | Hero, selected work, approach, playground, skills, experience, contact |
 | `/work/:slug` | Case study: problem, build, result, links |
-| `/work/ai-lab` | Twelve-project AI lab: metrics, frameworks, test evidence |
 | `/demos/motif-explorer` | 18 songket motifs with search, filters, keyboard dialog |
 | `/demos/components` | Buttons, field, switch, segmented control, streaming answer panel |
 | `/demos/tint` | Seed-to-token palette lab with contrast checks |
@@ -50,7 +49,6 @@ npm run preview  # serve the build
 - Main app bundle: 107 kB gzip. Routes are lazy-loaded. Total transfer: 813 KiB.
 - No motion library. Scroll reveals are CSS transitions and respect `prefers-reduced-motion`.
 - Dataset Explorer is the original MIT project from [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis), copied into `public/demos/dataset-explorer`. Its sample data is synthetic.
-- AI Portfolio Lab: 40 passing tests, 1 skipped outside the CrewAI environment. Agent tests run against a local OpenAI-compatible server, so no API key is required. Repo: [Irfandroid/ai-portfolio-lab](https://github.com/Irfandroid/ai-portfolio-lab).
 - Motif Explorer uses the thesis dataset: 10 GAN outputs and 8 photos.
 - The CV page prints to A4 with `@media print`.
 
@@ -69,7 +67,6 @@ npm run preview  # serve the build
 - Component Lab: [Irfandroid/component-lab](https://github.com/Irfandroid/component-lab)
 - Dataset Explorer: [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis)
 - Songket GAN: [Irfandroid/songketgan](https://github.com/Irfandroid/songketgan)
-- AI Portfolio Lab: [Irfandroid/ai-portfolio-lab](https://github.com/Irfandroid/ai-portfolio-lab)
 
 Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 

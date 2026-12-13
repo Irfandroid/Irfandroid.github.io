@@ -90,8 +90,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
     "md:col-span-5",
     "md:col-span-5",
     "md:col-span-7",
-    "md:col-span-7",
-    "md:col-span-5",
+    "md:col-span-12",
   ];
 
   return (
@@ -113,7 +112,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
                 <ArrowDown size={15} weight="regular" />
               </a>
               <a
-                href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=8"
+                href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=9"
                 download
                 className="btn btn-secondary"
               >
