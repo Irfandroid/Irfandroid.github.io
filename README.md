@@ -49,6 +49,11 @@ npm run preview  # serve the build
 ## Source links
 
 - This site: [Irfandroid/Irfandroid.github.io](https://github.com/Irfandroid/Irfandroid.github.io)
+- Tint: [Irfandroid/tint](https://github.com/Irfandroid/tint)
+- Loom: [Irfandroid/loom](https://github.com/Irfandroid/loom)
+- Brief: [Irfandroid/brief](https://github.com/Irfandroid/brief)
+- Motif Explorer: [Irfandroid/motif-explorer](https://github.com/Irfandroid/motif-explorer)
+- Component Lab: [Irfandroid/component-lab](https://github.com/Irfandroid/component-lab)
 - Dataset Explorer: [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis)
 - Songket GAN: [Irfandroid/songketgan](https://github.com/Irfandroid/songketgan)
 

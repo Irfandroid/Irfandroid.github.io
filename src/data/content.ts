@@ -49,7 +49,7 @@ export const caseStudies: CaseStudy[] = [
     image: "/img/case-tint.jpg",
     alt: "Tint palette lab with a clay seed, ten color steps, and a component preview",
     demo: "/demos/tint",
-    source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Tint.tsx",
+    source: "https://github.com/Irfandroid/tint",
     seed: "#B4552D",
   },
   {
@@ -70,7 +70,7 @@ export const caseStudies: CaseStudy[] = [
     alt: "Loom storefront with six songket lots and a cart drawer",
     heroImage: "/img/case-loom.jpg",
     demo: "/demos/loom",
-    source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Loom.tsx",
+    source: "https://github.com/Irfandroid/loom",
     color: true,
   },
   {
@@ -92,7 +92,7 @@ export const caseStudies: CaseStudy[] = [
     heroImage: "/img/case-motif.jpg",
     demo: "/demos/motif-explorer",
     source:
-      "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/MotifExplorer.tsx",
+      "https://github.com/Irfandroid/motif-explorer",
   },
   {
     slug: "components",
@@ -113,7 +113,7 @@ export const caseStudies: CaseStudy[] = [
     heroImage: "/img/case-components.jpg",
     demo: "/demos/components",
     source:
-      "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Komponen.tsx",
+      "https://github.com/Irfandroid/component-lab",
   },
   {
     slug: "dataset-explorer",
@@ -153,7 +153,7 @@ export const caseStudies: CaseStudy[] = [
     alt: "Brief four-step form with a navy panel and a cream form",
     heroImage: "/img/case-brief.jpg",
     demo: "/demos/brief",
-    source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Brief.tsx",
+    source: "https://github.com/Irfandroid/brief",
     color: true,
   },
 ];
