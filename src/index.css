@@ -205,6 +205,10 @@
   outline-color: #173d2c;
 }
 
+.brief :focus-visible {
+  outline-color: #e4572e;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .loom-panel {
     animation: none;

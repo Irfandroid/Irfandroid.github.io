@@ -1,6 +1,6 @@
 # Portfolio: Muhamad Irfan Afriyansyah
 
-Front-end developer portfolio: five case studies, five live demos, a command menu, and a print-ready CV.
+Front-end developer portfolio: six case studies, six live demos, a command menu, and a print-ready CV.
 
 ## Run
 
@@ -23,6 +23,7 @@ npm run preview  # serve the build
 | `/demos/components` | Buttons, field, switch, segmented control, streaming answer panel |
 | `/demos/tint` | Seed-to-token palette lab with contrast checks |
 | `/demos/loom` | Concept storefront with a persistent cart |
+| `/demos/brief` | Four-step project brief with validation and draft recovery |
 | `/demos/dataset-explorer/index.html` | Original static CSV/TSV explorer |
 | `/cv` | CV with print styles and a direct PDF download |
 
@@ -31,6 +32,7 @@ npm run preview  # serve the build
 - [Portfolio architecture](docs/portfolio.md)
 - [Tint](docs/tint.md)
 - [Loom](docs/loom.md)
+- [Brief](docs/brief.md)
 - [Motif Explorer](docs/motif-explorer.md)
 - [Component Lab](docs/component-lab.md)
 - [Dataset Explorer](docs/dataset-explorer.md)
@@ -78,6 +80,7 @@ Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so
 
 - `hero-keyboard`: CC0 photography via Openverse.
 - `work-loom`, `case-loom`: screenshots of the Loom storefront and cart.
+- `work-brief`, `case-brief`: screenshots of the Brief form.
 - `work-motif`, `case-motif`, `work-komponen`, `case-components`: screenshots of this site.
 - `case-tint`: screenshot of the Tint tool with the Clay seed.
 - `work-dataset`, `case-dataset`: screenshots of the dataset explorer.

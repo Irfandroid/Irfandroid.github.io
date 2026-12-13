@@ -24,7 +24,7 @@ import {
 } from "../data/content";
 
 function ProjectCard({ study, index }: { study: CaseStudy; index: number }) {
-  const height = index < 2 ? "h-[280px] md:h-[420px]" : "h-[260px] md:h-[340px]";
+  const height = index < 2 || index === 4 ? "h-[280px] md:h-[420px]" : "h-[260px] md:h-[340px]";
 
   return (
     <article>
@@ -83,6 +83,13 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
   const featured = caseStudies.find((study) => study.slug === "tint");
   const work = caseStudies.filter((study) => study.slug !== "tint");
   const featuredPalette = makePalette(featured?.seed ?? "#B4552D");
+  const workSpans = [
+    "md:col-span-7",
+    "md:col-span-5",
+    "md:col-span-5",
+    "md:col-span-7",
+    "md:col-span-12",
+  ];
 
   return (
     <main>
@@ -193,7 +200,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
             Selected work
           </h2>
           <p className="mt-3 max-w-[54ch] text-base leading-relaxed text-muted">
-            Four more builds, all live. Each title opens a short case study.
+            Five more builds, all live. Each title opens a short case study.
           </p>
         </Reveal>
 
@@ -202,7 +209,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
             <Reveal
               key={study.slug}
               delay={(index % 2) * 0.06}
-              className={index === 0 || index === 3 ? "md:col-span-7" : "md:col-span-5"}
+              className={workSpans[index]}
             >
               <ProjectCard study={study} index={index} />
             </Reveal>
@@ -241,7 +248,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
               Playground
             </h2>
             <p className="mt-3 max-w-[46ch] text-base leading-relaxed text-muted">
-              Five live builds. Four use this site's components; one is a standalone client-side app.
+              Six live builds. Five use this site's components; one is a standalone client-side app.
               Try them, then read how they were made.
             </p>
             <button type="button" onClick={onOpenPalette} className="btn btn-secondary mt-6">

@@ -42,6 +42,12 @@ export function CommandPalette({
         run: () => navigate("/demos/loom"),
       },
       {
+        id: "brief",
+        label: "Brief form",
+        hint: "Live demo",
+        run: () => navigate("/demos/brief"),
+      },
+      {
         id: "motif",
         label: "Motif Explorer",
         hint: "Live demo",

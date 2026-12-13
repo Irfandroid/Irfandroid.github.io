@@ -135,6 +135,27 @@ export const caseStudies: CaseStudy[] = [
     demo: "/demos/dataset-explorer/index.html",
     source: "https://github.com/Irfandroid/dataset-analis",
   },
+  {
+    slug: "brief",
+    title: "Brief",
+    year: "2026",
+    role: "Front-end, form flow",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A four-step project brief with per-step validation, a review, draft recovery, and a local success state.",
+    problem:
+      "Long forms fail in the details: errors that only appear on submit, lost drafts, and steps that never say what is missing.",
+    build:
+      "Four steps with inline validation, an error summary, focus to the first invalid field, a review with edit links, a localStorage draft, and a success state. No backend.",
+    result:
+      "The flow is keyboard operable, a draft survives a reload, and the final state is explicit about being a demo. No data leaves the browser.",
+    image: "/img/work-brief.jpg",
+    alt: "Brief four-step form with a navy panel and a cream form",
+    heroImage: "/img/case-brief.jpg",
+    demo: "/demos/brief",
+    source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Brief.tsx",
+    color: true,
+  },
 ];
 
 export const cvProjects = [
@@ -157,6 +178,15 @@ export const cvProjects = [
     href: "/demos/loom",
   },
   {
+    slug: "brief",
+    title: "Brief",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Four-step project brief with inline validation, a review, draft recovery, and a local success state.",
+    href: "/demos/brief",
+  },
+  {
     slug: "motif-explorer",
     title: "Motif Explorer",
     year: "2026",
@@ -164,15 +194,6 @@ export const cvProjects = [
     summary:
       "Searchable gallery for 10 GAN outputs and 8 dataset photos, with filters, a keyboard dialog, and empty states.",
     href: "/demos/motif-explorer",
-  },
-  {
-    slug: "components",
-    title: "Component Lab",
-    year: "2026",
-    stack: "React, TypeScript, CSS",
-    summary:
-      "Accessible component demo covering disabled, invalid, success, switch, and streaming answer states with real interaction.",
-    href: "/demos/components",
   },
   {
     slug: "dataset-explorer",

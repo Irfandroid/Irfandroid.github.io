@@ -16,6 +16,7 @@ React 19, TypeScript, Tailwind CSS v4, Vite. No UI kit, no motion library, no ru
 | `/demos/components` | React component and answer-panel demo |
 | `/demos/tint` | React palette lab |
 | `/demos/loom` | Standalone concept storefront with a cart |
+| `/demos/brief` | Standalone four-step brief form |
 | `/demos/dataset-explorer/index.html` | Original static dataset explorer, copied from its MIT repo |
 | `/cv` | CV with print styles |
 
