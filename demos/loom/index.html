@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhamad Irfan Afriyansyah - Front-End Developer</title>
+    <meta
+      name="description"
+      content="Front-end developer in Tangerang. React and TypeScript interfaces for AI and data products, with live demos and case studies."
+    />
+    <meta property="og:title" content="Muhamad Irfan Afriyansyah - Front-End Developer" />
+    <meta
+      property="og:description"
+      content="React and TypeScript interfaces for AI and data products. Live demos, case studies, and a print-ready CV."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://irfandroid.github.io/img/work-motif.jpg" />
+    <meta property="og:url" content="https://irfandroid.github.io/" />
+    <link rel="canonical" href="https://irfandroid.github.io/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fonts/geist-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/geist-mono-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <meta name="theme-color" content="#F2F2EE" />
+    <link
+      rel="preload"
+      as="image"
+      href="/img/hero-keyboard.jpg"
+      imagesrcset="/img/hero-keyboard-640.jpg 640w, /img/hero-keyboard.jpg 960w"
+      imagesizes="(min-width: 768px) 40vw, 100vw"
+      fetchpriority="high"
+    />
+    <script>
+      // Set the theme before first paint so the page does not flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var dark = saved
+            ? saved === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.classList.toggle("dark", dark);
+          document.documentElement.style.colorScheme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CkxdWn5u.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BQV2QyMC.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
