@@ -53,6 +53,27 @@ export const caseStudies: CaseStudy[] = [
     seed: "#B4552D",
   },
   {
+    slug: "ai-lab",
+    title: "AI Portfolio Lab",
+    year: "2026",
+    role: "AI engineering, evaluation",
+    stack:
+      "Python, LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK, PyTorch",
+    summary:
+      "Twelve AI projects in one tested monorepo: AutoML, agents, MCP, agentic RAG, distributed training, and production guards.",
+    problem:
+      "AI portfolio projects usually stop at a notebook or a happy-path demo. The hard parts are the ones that decide whether a system can ship: verification, failure paths, evaluation, and a test suite that runs without a paid API key.",
+    build:
+      "One repository with twelve self-contained projects and a shared labkit: a deterministic OpenAI-compatible server, JSONL tracing, guardrails, and a golden-case eval runner. Agent projects use the real frameworks (LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK) against the local endpoint. Classic ML projects keep their metrics, thresholds, and reason codes in checked-in reports.",
+    result:
+      "40 tests pass, 1 is skipped outside the CrewAI environment. Credit approval reaches 0.892 test AUC with a 7.9% rejected rate at 80% capacity; the guardrail suite passes 11 of 11 cases at a 2.77 ms median; two-process PyTorch training reports identical weight checksums at 2,010 samples per second.",
+    image: "/img/work-ai-lab.jpg",
+    alt: "AI Portfolio Lab dashboard with twelve projects, four result metrics, and pass states",
+    heroImage: "/img/case-ai-lab.jpg",
+    source: "https://github.com/Irfandroid/ai-portfolio-lab",
+    color: true,
+  },
+  {
     slug: "loom",
     title: "Loom",
     year: "2026",
@@ -265,6 +286,17 @@ export const caseStudies: CaseStudy[] = [
 
 export const cvProjects = [
   {
+    slug: "ai-lab",
+    title: "AI Portfolio Lab",
+    year: "2026",
+    stack:
+      "Python, LangGraph, FastMCP, OpenAI Agents SDK, CrewAI, smolagents, Google ADK, PyTorch",
+    summary:
+      "Twelve tested AI projects: AutoML, LangGraph and CrewAI agents, agentic RAG with citations, an MCP server, distributed training, and a guardrail plus eval layer. 40 tests run offline against a local model server.",
+    href: "",
+    repo: "https://github.com/Irfandroid/ai-portfolio-lab",
+  },
+  {
     slug: "tint",
     title: "Tint",
     year: "2026",
@@ -396,7 +428,8 @@ export const skills = [
   },
   {
     label: "data and ml",
-    items: "Python, Pandas, NumPy, TensorFlow, PyTorch, Power BI, SQL",
+    items:
+      "Python, Pandas, NumPy, scikit-learn, PyTorch, LangGraph, RAG, MCP, agent evaluation, Power BI, SQL",
   },
 ];
 
@@ -463,6 +496,7 @@ export const skillGroups = [
   },
   {
     label: "data",
-    items: "Python, Pandas, NumPy, TensorFlow, PyTorch, Power BI, SQL",
+    items:
+      "Python, Pandas, NumPy, scikit-learn, PyTorch, LangGraph, RAG, MCP, agent evaluation, Power BI, SQL",
   },
 ];

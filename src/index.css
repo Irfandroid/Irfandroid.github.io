@@ -294,8 +294,8 @@
   .cv-page dd,
   .cv-page a,
   .cv-page span {
-    font-size: 9pt !important;
-    line-height: 1.38 !important;
+    font-size: 8.8pt !important;
+    line-height: 1.34 !important;
   }
 
   .cv-page .meta {
@@ -360,19 +360,19 @@
   }
 
   .cv-aside {
-    margin-top: 5mm !important;
+    margin-top: 4mm !important;
   }
 
   .cv-main > * + *,
   .cv-aside > * + * {
-    margin-top: 3.5mm !important;
+    margin-top: 3mm !important;
   }
 
   .cv-entry {
     break-inside: avoid;
     page-break-inside: avoid;
-    margin-top: 2mm !important;
-    padding-top: 2mm !important;
+    margin-top: 1.6mm !important;
+    padding-top: 1.6mm !important;
   }
 
   .cv-aside ul,

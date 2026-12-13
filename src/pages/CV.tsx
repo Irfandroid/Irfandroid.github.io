@@ -22,7 +22,9 @@ function projectUrl(href: string) {
 export function CV() {
   useTitle("CV - Muhamad Irfan Afriyansyah");
   const appSlugs = ["circle", "kios", "reel", "relay", "slate"];
-  const appProjects = cvProjects.filter((project) => appSlugs.includes(project.slug));
+  const appProjects = cvProjects.filter(
+    (project) => project.slug === "ai-lab" || appSlugs.includes(project.slug),
+  );
 
   return (
     <main id="konten" className="cv-page shell py-8 md:py-12">
@@ -38,7 +40,7 @@ export function CV() {
             Print
           </button>
           <a
-            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=7"
+            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=8"
             download
             className="btn btn-primary"
           >
@@ -56,9 +58,9 @@ export function CV() {
         <p className="mt-5 max-w-[68ch] text-[15px] leading-relaxed text-muted">
           Front-end developer with a BSc in Computer Science and two years of experience across data
           and machine learning. I build web interfaces with{" "}
-          <strong className="font-semibold text-ink">React, TypeScript, and CSS</strong>, including
-          data tools, static pages, and this portfolio. Comfortable with real datasets,
-          documentation, and evaluating results.
+          <strong className="font-semibold text-ink">React, TypeScript, and CSS</strong>, and tested
+          AI systems with Python, from retrieval and agents to MCP tools and evaluation. Comfortable
+          with real datasets, documentation, and verifying results before shipping.
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
           <a href={`mailto:${profile.email}`} className="inline-flex items-center gap-1.5 link-quiet">
