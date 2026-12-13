@@ -74,7 +74,7 @@ export function CV() {
       <div className="cv-grid mt-10 grid gap-12 md:grid-cols-12 md:gap-10">
         <div className="cv-main space-y-10 md:col-span-8">
           <section>
-            <SectionTitle>Experience</SectionTitle>
+            <SectionTitle>Work Experience</SectionTitle>
             <div className="mt-5 space-y-7">
               {experience.map((job) => (
                 <article key={`${job.role}-${job.org}`} className="cv-entry border-t border-line pt-5">
@@ -105,7 +105,14 @@ export function CV() {
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h3 className="text-[15px] font-semibold tracking-[-0.01em]">
                       {project.href ? (
-                        <a href={project.href} className="link-quiet">
+                        <a
+                          href={
+                            project.href.startsWith("http")
+                              ? project.href
+                              : `${profile.portfolio}${project.href}`
+                          }
+                          className="link-quiet"
+                        >
                           {project.title}
                         </a>
                       ) : (
@@ -158,9 +165,8 @@ export function CV() {
             <ul className="mt-5 space-y-3">
               {certifications.map((cert) => (
                 <li key={cert.title} className="border-t border-line pt-3">
-                  <p className="text-sm leading-snug">{cert.title}</p>
-                  <p className="meta mt-1">
-                    {cert.issuer}, {cert.year}
+                  <p className="text-sm leading-snug">
+                    {cert.title} - {cert.issuer}, {cert.year}
                   </p>
                 </li>
               ))}

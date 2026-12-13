@@ -245,7 +245,7 @@ export const experience = [
     role: "Machine Learning Intern",
     org: "FlyRank AI",
     place: "Remote",
-    period: "Jun 2026 - present",
+    period: "Jun 2026 - Present",
     points: [
       "Build and evaluate Python machine learning models for an organic growth product.",
       "Prepare training data and report experiment results to the ML team.",
@@ -255,7 +255,7 @@ export const experience = [
     role: "Data Annotator",
     org: "Thoth AI",
     place: "Jakarta, contract",
-    period: "Jun 2025 - present",
+    period: "Jun 2025 - Present",
     points: [
       "Annotate image and document datasets used to train and evaluate models.",
       "Run quality checks so label consistency meets project targets.",

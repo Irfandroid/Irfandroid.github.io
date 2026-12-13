@@ -56,13 +56,13 @@ Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 
 ## CV PDF
 
-`public/cv/muhamad-irfan-afriyansyah-cv.pdf` is generated from the live `/cv` page with Edge headless print, so the project links in the PDF point at the public site:
+`public/cv/muhamad-irfan-afriyansyah-cv.pdf` is generated from `/cv` with Edge headless print after a production preview is running. Project links are absolute (`profile.portfolio` + route), so the PDF always points at the public site:
 
 ```powershell
-& "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=12000 --print-to-pdf="public\cv\muhamad-irfan-afriyansyah-cv.pdf" "https://irfandroid.github.io/cv"
+& "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf="public\cv\muhamad-irfan-afriyansyah-cv.pdf" "http://localhost:4173/cv"
 ```
 
-Printing from `localhost` instead leaves `http://localhost:4173` links in the PDF. Deploy the current `main` first, then print. The page is A4, two pages, and the toolbar is hidden by print CSS.
+The screen keeps the two-column layout. Print CSS switches to one column, Arial, plain headings, and a top-to-bottom order so ATS parsers read it cleanly. The page is A4 and two pages.
 
 ## Deploy
 
