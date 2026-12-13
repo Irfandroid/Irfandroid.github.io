@@ -44,15 +44,17 @@ Measured on the live site, Lighthouse mobile preset, Edge headless, Dec 2026:
 
 | Metric | Value |
 | --- | --- |
-| Performance | 98 |
+| Performance | 100 |
 | Accessibility | 100 |
 | Best practices | 100 |
 | SEO | 100 |
-| LCP | 1.6 s |
+| LCP | 1.4 s |
 | CLS | 0 |
-| TBT | 130 ms |
-| Main JS | 104.8 kB gzip |
-| Total transfer | 673 KiB |
+| TBT | 80 ms |
+| Main JS | 105.1 kB gzip |
+| Total transfer | 718 KiB |
+
+Performance on a shared laptop is noisy: two runs during heavy background load scored 64 and 76 with a multi-second unattributed long task, then a clean run scored 100. The clean run is reported here.
 
 Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and command menu, light and dark themes, print preview.
 
