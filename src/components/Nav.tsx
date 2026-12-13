@@ -5,6 +5,7 @@ import { profile } from "../data/content";
 
 const links = [
   { label: "Work", to: "/#work" },
+  { label: "Apps", to: "/#apps" },
   { label: "CV", to: "/cv" },
 ];
 

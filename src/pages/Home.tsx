@@ -220,9 +220,12 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
         </div>
       </section>
 
-      <section id="apps" className="shell scroll-mt-20 py-16 md:py-24">
+      <section id="apps" aria-labelledby="apps-title" className="shell scroll-mt-20 py-16 md:py-24">
         <Reveal>
-          <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.05] tracking-[-0.03em]">
+          <h2
+            id="apps-title"
+            className="text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.05] tracking-[-0.03em]"
+          >
             React app studies
           </h2>
           <p className="mt-3 max-w-[58ch] text-base leading-relaxed text-muted">
