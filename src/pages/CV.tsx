@@ -15,6 +15,10 @@ function SectionTitle({ children }: { children: string }) {
   return <h2 className="font-mono text-[11px] tracking-[0.04em] text-muted">{children}</h2>;
 }
 
+function projectUrl(href: string) {
+  return href.startsWith("http") ? href : `${profile.portfolio}${href}`;
+}
+
 export function CV() {
   useTitle("CV - Muhamad Irfan Afriyansyah");
 
@@ -107,14 +111,7 @@ export function CV() {
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h3 className="text-[15px] font-semibold tracking-[-0.01em]">
                       {project.href ? (
-                        <a
-                          href={
-                            project.href.startsWith("http")
-                              ? project.href
-                              : `${profile.portfolio}${project.href}`
-                          }
-                          className="link-quiet"
-                        >
+                        <a href={projectUrl(project.href)} className="link-quiet">
                           {project.title}
                         </a>
                       ) : (
@@ -123,7 +120,17 @@ export function CV() {
                     </h3>
                     <span className="meta">{project.year}</span>
                   </div>
-                  <p className="meta mt-1">{project.stack}</p>
+                  <div className="mt-1 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+                    <p className="meta">{project.stack}</p>
+                    {project.href ? (
+                      <a
+                        href={projectUrl(project.href)}
+                        className="text-xs text-muted link-quiet underline decoration-line underline-offset-2"
+                      >
+                        {projectUrl(project.href).replace(/^https?:\/\//, "")}
+                      </a>
+                    ) : null}
+                  </div>
                   <p className="mt-2 max-w-[62ch] text-sm leading-relaxed text-muted">
                     {project.summary}
                   </p>
