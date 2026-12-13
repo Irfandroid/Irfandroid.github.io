@@ -22,7 +22,6 @@ function projectUrl(href: string) {
 export function CV() {
   useTitle("CV - Muhamad Irfan Afriyansyah");
   const appSlugs = ["circle", "kios", "reel", "relay", "slate"];
-  const coreProjects = cvProjects.filter((project) => !appSlugs.includes(project.slug));
   const appProjects = cvProjects.filter((project) => appSlugs.includes(project.slug));
 
   return (
@@ -39,7 +38,7 @@ export function CV() {
             Print
           </button>
           <a
-            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=6"
+            href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=7"
             download
             className="btn btn-primary"
           >
@@ -109,7 +108,7 @@ export function CV() {
           <section>
             <SectionTitle>Projects</SectionTitle>
             <div className="mt-5 space-y-5">
-              {coreProjects.map((project) => (
+              {appProjects.map((project) => (
                 <article key={project.slug} className="cv-entry border-t border-line pt-4">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h3 className="text-[15px] font-semibold tracking-[-0.01em]">
@@ -147,37 +146,6 @@ export function CV() {
                   </div>
                 </article>
               ))}
-              <article className="cv-entry border-t border-line pt-4">
-                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                  <h3 className="text-[15px] font-semibold tracking-[-0.01em]">
-                    React app studies
-                  </h3>
-                  <span className="meta">2026</span>
-                </div>
-                <p className="meta mt-1">React, TypeScript, CSS</p>
-                <p className="mt-2 text-sm leading-relaxed text-muted">
-                  Five standalone apps from freeCodeCamp's list: social, commerce, entertainment,
-                  messaging, and productivity.
-                </p>
-                <ul className="mt-1.5 space-y-0.5 text-xs">
-                  {appProjects.map((project) => (
-                    <li key={project.slug}>
-                      <a
-                        href={projectUrl(project.href)}
-                        className="link-quiet underline decoration-line underline-offset-2"
-                      >
-                        {project.title}
-                      </a>
-                      <span className="text-muted">
-                        {" - Live: "}
-                        {project.href.replace(/^\/demos\//, "irfandroid.github.io/demos/")}
-                        {" / Code: "}
-                        {project.repo?.replace(/^https?:\/\//, "")}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
             </div>
           </section>
 
