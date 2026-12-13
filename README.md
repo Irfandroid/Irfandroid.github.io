@@ -69,6 +69,7 @@ npm run preview  # serve the build
 - Component Lab: [Irfandroid/component-lab](https://github.com/Irfandroid/component-lab)
 - Dataset Explorer: [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis)
 - Songket GAN: [Irfandroid/songketgan](https://github.com/Irfandroid/songketgan)
+- AI Portfolio Lab: [Irfandroid/ai-portfolio-lab](https://github.com/Irfandroid/ai-portfolio-lab)
 
 Live site: [https://irfandroid.github.io](https://irfandroid.github.io)
 
