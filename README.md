@@ -46,8 +46,8 @@ npm run preview  # serve the build
 
 ## Evidence
 
-- Lighthouse mobile on the live site, December 2026: 100 performance, 100 accessibility, 100 best practices, 100 SEO. LCP 1.4 s, CLS 0, TBT 80 ms.
-- Main app bundle: 105.1 kB gzip. Routes are lazy-loaded. Total transfer: 718 KiB.
+- Lighthouse mobile on the live site, December 2026: 99 performance, 100 accessibility, 100 best practices, 100 SEO. LCP 1.6 s, CLS 0, TBT 90 ms.
+- Main app bundle: 107 kB gzip. Routes are lazy-loaded. Total transfer: 813 KiB.
 - No motion library. Scroll reveals are CSS transitions and respect `prefers-reduced-motion`.
 - Dataset Explorer is the original MIT project from [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis), copied into `public/demos/dataset-explorer`. Its sample data is synthetic.
 - AI Portfolio Lab: 40 passing tests, 1 skipped outside the CrewAI environment. Agent tests run against a local OpenAI-compatible server, so no API key is required. Repo: [Irfandroid/ai-portfolio-lab](https://github.com/Irfandroid/ai-portfolio-lab).

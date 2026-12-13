@@ -44,17 +44,17 @@ Measured on the live site, Lighthouse mobile preset, Edge headless, Dec 2026:
 
 | Metric | Value |
 | --- | --- |
-| Performance | 100 |
+| Performance | 99 |
 | Accessibility | 100 |
 | Best practices | 100 |
 | SEO | 100 |
-| LCP | 1.4 s |
+| LCP | 1.6 s |
 | CLS | 0 |
-| TBT | 80 ms |
-| Main JS | 105.1 kB gzip |
-| Total transfer | 718 KiB |
+| TBT | 90 ms |
+| Main JS | 107 kB gzip |
+| Total transfer | 813 KiB |
 
-Performance on a shared laptop is noisy: two runs during heavy background load scored 64 and 76 with a multi-second unattributed long task, then a clean run scored 100. The clean run is reported here.
+Performance on a shared laptop is noisy. This run used the live site after the React app studies section was added.
 
 Also checked: 360 px viewport with no horizontal overflow, keyboard dialog and command menu, light and dark themes, print preview.
 
