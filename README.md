@@ -1,6 +1,6 @@
 # Portfolio: Muhamad Irfan Afriyansyah
 
-Front-end developer portfolio: five case studies, four live demos, a command menu, and a print-ready CV.
+Front-end developer portfolio: five case studies, five live demos, a command menu, and a print-ready CV.
 
 ## Run
 
@@ -22,6 +22,7 @@ npm run preview  # serve the build
 | `/demos/motif-explorer` | 18 songket motifs with search, filters, keyboard dialog |
 | `/demos/components` | Buttons, field, switch, segmented control, streaming answer panel |
 | `/demos/tint` | Seed-to-token palette lab with contrast checks |
+| `/demos/loom` | Concept storefront with a persistent cart |
 | `/demos/dataset-explorer/index.html` | Original static CSV/TSV explorer |
 | `/cv` | CV with print styles and a direct PDF download |
 
@@ -29,14 +30,15 @@ npm run preview  # serve the build
 
 - [Portfolio architecture](docs/portfolio.md)
 - [Tint](docs/tint.md)
+- [Loom](docs/loom.md)
 - [Motif Explorer](docs/motif-explorer.md)
 - [Component Lab](docs/component-lab.md)
 - [Dataset Explorer](docs/dataset-explorer.md)
 
 ## Evidence
 
-- Lighthouse mobile on the live site, December 2026: 98 performance, 100 accessibility, 100 best practices, 100 SEO. LCP 1.6 s, CLS 0, TBT 140 ms.
-- Main app bundle: 104.7 kB gzip. Routes are lazy-loaded.
+- Lighthouse mobile on the live site, December 2026: 98 performance, 100 accessibility, 100 best practices, 100 SEO. LCP 2.1 s, CLS 0, TBT 100 ms.
+- Main app bundle: 104.8 kB gzip. Routes are lazy-loaded. Total transfer: 673 KiB.
 - No motion library. Scroll reveals are CSS transitions and respect `prefers-reduced-motion`.
 - Dataset Explorer is the original MIT project from [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis), copied into `public/demos/dataset-explorer`. Its sample data is synthetic.
 - Motif Explorer uses the thesis dataset: 10 GAN outputs and 8 photos.
@@ -74,7 +76,8 @@ Then publish `dist` to the `gh-pages` branch. `build:pages` writes `404.html` so
 
 ## Images
 
-- `hero-keyboard` and `work-portfolio`: CC0 photography via Openverse.
+- `hero-keyboard`: CC0 photography via Openverse.
+- `work-loom`, `case-loom`: screenshots of the Loom storefront and cart.
 - `work-motif`, `case-motif`, `work-komponen`, `case-components`: screenshots of this site.
 - `case-tint`: screenshot of the Tint tool with the Clay seed.
 - `work-dataset`, `case-dataset`: screenshots of the dataset explorer.

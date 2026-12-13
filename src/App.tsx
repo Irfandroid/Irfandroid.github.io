@@ -17,6 +17,7 @@ const Komponen = lazy(() =>
   import("./pages/Komponen").then((module) => ({ default: module.Komponen })),
 );
 const Tint = lazy(() => import("./pages/Tint").then((module) => ({ default: module.Tint })));
+const Loom = lazy(() => import("./pages/Loom").then((module) => ({ default: module.Loom })));
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -98,6 +99,7 @@ export default function App() {
             </Shell>
           }
         />
+        <Route path="/demos/loom" element={<Loom />} />
         <Route
           path="/work/:slug"
           element={

@@ -14,6 +14,7 @@ export type CaseStudy = {
   demo?: string;
   source?: string;
   seed?: string;
+  color?: boolean;
 };
 
 export const profile = {
@@ -50,6 +51,27 @@ export const caseStudies: CaseStudy[] = [
     demo: "/demos/tint",
     source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Tint.tsx",
     seed: "#B4552D",
+  },
+  {
+    slug: "loom",
+    title: "Loom",
+    year: "2026",
+    role: "Front-end, interaction design",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A concept storefront for six songket archive pieces, with a cart that survives a reload.",
+    problem:
+      "Carts break in familiar places: hidden totals, unclear quantities, empty states with no way back, and drawers that trap keyboard users.",
+    build:
+      "Six lots, add and remove, quantity controls, subtotal, free shipping, total, an empty state, localStorage, and a focus-trapped drawer that follows the WAI-ARIA dialog pattern. Prices are sample data and labeled.",
+    result:
+      "The cart persists across reloads, every state is reachable with the keyboard, and the drawer shows the full total before checkout. No backend, no payment.",
+    image: "/img/work-loom.jpg",
+    alt: "Loom storefront with six songket lots and a cart drawer",
+    heroImage: "/img/case-loom.jpg",
+    demo: "/demos/loom",
+    source: "https://github.com/Irfandroid/Irfandroid.github.io/blob/main/src/pages/Loom.tsx",
+    color: true,
   },
   {
     slug: "motif-explorer",
@@ -113,24 +135,6 @@ export const caseStudies: CaseStudy[] = [
     demo: "/demos/dataset-explorer/index.html",
     source: "https://github.com/Irfandroid/dataset-analis",
   },
-  {
-    slug: "portfolio",
-    title: "This Portfolio",
-    year: "2026",
-    role: "Front-end, design, content",
-    stack: "React, TypeScript, Tailwind v4, Vite",
-    summary:
-      "The site you are reading: two themes, a command menu, a print-ready CV, and scroll reveals that can be switched off.",
-    problem:
-      "Most developer portfolios are a list of technologies. I wanted the site itself to be the evidence, not the place where evidence is described.",
-    build:
-      "A static React build with CSS variables for theming, a Cmd+K palette with keyboard navigation, and print styles for the CV. Scroll reveals are CSS transitions and respect prefers-reduced-motion.",
-    result:
-      "No UI kit, no icon font, and no runtime data fetching. Every project has a case study, and four can be tried in place.",
-    image: "/img/work-portfolio.webp",
-    alt: "Notebook with interface wireframes and two pens on a desk",
-    source: "https://github.com/Irfandroid/Irfandroid.github.io",
-  },
 ];
 
 export const cvProjects = [
@@ -142,6 +146,15 @@ export const cvProjects = [
     summary:
       "Seed-to-token palette lab with ten steps, light and dark themes, WCAG contrast checks, and CSS copy.",
     href: "/demos/tint",
+  },
+  {
+    slug: "loom",
+    title: "Loom",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Concept storefront with a persistent cart, quantity controls, empty state, and a focus-trapped cart drawer.",
+    href: "/demos/loom",
   },
   {
     slug: "motif-explorer",
@@ -169,15 +182,6 @@ export const cvProjects = [
     summary:
       "Client-side CSV and TSV explorer with type inference, charts, and a 420-row sample. No framework and no dependencies.",
     href: "/demos/dataset-explorer/index.html",
-  },
-  {
-    slug: "songket-gan",
-    title: "Songket GAN",
-    year: "2024",
-    stack: "PyTorch, StyleGAN2-ADA",
-    summary:
-      "StyleGAN2-ADA fine-tuned on 7,519 songket motifs for my thesis. FID 38.50 and IS 4.32 at checkpoint 001818.",
-    href: "https://github.com/Irfandroid/songketgan",
   },
 ];
 

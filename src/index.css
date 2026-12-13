@@ -186,6 +186,31 @@
   transform: none;
 }
 
+@keyframes loom-in {
+  from {
+    opacity: 0.7;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.loom-panel {
+  animation: loom-in 240ms var(--ease-out);
+}
+
+.loom :focus-visible {
+  outline-color: #173d2c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loom-panel {
+    animation: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal {
     opacity: 1;

@@ -34,7 +34,9 @@ function ProjectCard({ study, index }: { study: CaseStudy; index: number }) {
             src={study.image}
             alt={study.alt}
             loading="lazy"
-            className="h-full w-full object-cover grayscale transition duration-500 ease-out group-hover:scale-[1.02] group-hover:grayscale-0 dark:brightness-90"
+            className={`h-full w-full object-cover transition duration-500 ease-out group-hover:scale-[1.02] dark:brightness-90 ${
+              study.color ? "" : "grayscale group-hover:grayscale-0"
+            }`}
           />
         </div>
         <div className="mt-4 flex items-baseline justify-between gap-4">
@@ -191,7 +193,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
             Selected work
           </h2>
           <p className="mt-3 max-w-[54ch] text-base leading-relaxed text-muted">
-            Four more builds, three you can try in place. Each title opens a short case study.
+            Four more builds, all live. Each title opens a short case study.
           </p>
         </Reveal>
 
@@ -239,7 +241,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
               Playground
             </h2>
             <p className="mt-3 max-w-[46ch] text-base leading-relaxed text-muted">
-              Four live builds. Three use this site's components; one is a standalone client-side app.
+              Five live builds. Four use this site's components; one is a standalone client-side app.
               Try them, then read how they were made.
             </p>
             <button type="button" onClick={onOpenPalette} className="btn btn-secondary mt-6">
