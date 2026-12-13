@@ -48,6 +48,36 @@ export function CommandPalette({
         run: () => navigate("/demos/brief"),
       },
       {
+        id: "circle",
+        label: "Circle feed",
+        hint: "Live demo",
+        run: () => window.open("/demos/circle/", "_blank", "noreferrer"),
+      },
+      {
+        id: "kios",
+        label: "Kios checkout",
+        hint: "Live demo",
+        run: () => window.open("/demos/kios/", "_blank", "noreferrer"),
+      },
+      {
+        id: "reel",
+        label: "Reel catalogue",
+        hint: "Live demo",
+        run: () => window.open("/demos/reel/", "_blank", "noreferrer"),
+      },
+      {
+        id: "relay",
+        label: "Relay messenger",
+        hint: "Live demo",
+        run: () => window.open("/demos/relay/", "_blank", "noreferrer"),
+      },
+      {
+        id: "slate",
+        label: "Slate notes",
+        hint: "Live demo",
+        run: () => window.open("/demos/slate/", "_blank", "noreferrer"),
+      },
+      {
         id: "motif",
         label: "Motif Explorer",
         hint: "Live demo",

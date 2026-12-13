@@ -24,6 +24,11 @@ npm run preview  # serve the build
 | `/demos/tint` | Seed-to-token palette lab with contrast checks |
 | `/demos/loom` | Concept storefront with a persistent cart |
 | `/demos/brief` | Four-step project brief with validation and draft recovery |
+| `/demos/circle/` | Local-first social feed with likes, comments, and follows |
+| `/demos/kios/` | Storefront with cart and three-step checkout |
+| `/demos/reel/` | Film catalogue with watchlist and detail dialog |
+| `/demos/relay/` | Messaging demo synced across tabs with BroadcastChannel |
+| `/demos/slate/` | Markdown notes with preview and .md export |
 | `/demos/dataset-explorer/index.html` | Original static CSV/TSV explorer |
 | `/cv` | CV with print styles and a direct PDF download |
 
@@ -33,6 +38,7 @@ npm run preview  # serve the build
 - [Tint](docs/tint.md)
 - [Loom](docs/loom.md)
 - [Brief](docs/brief.md)
+- [React app studies](docs/app-studies.md)
 - [Motif Explorer](docs/motif-explorer.md)
 - [Component Lab](docs/component-lab.md)
 - [Dataset Explorer](docs/dataset-explorer.md)
@@ -52,6 +58,11 @@ npm run preview  # serve the build
 - Tint: [Irfandroid/tint](https://github.com/Irfandroid/tint)
 - Loom: [Irfandroid/loom](https://github.com/Irfandroid/loom)
 - Brief: [Irfandroid/brief](https://github.com/Irfandroid/brief)
+- Circle: [Irfandroid/circle](https://github.com/Irfandroid/circle)
+- Kios: [Irfandroid/kios](https://github.com/Irfandroid/kios)
+- Reel: [Irfandroid/reel](https://github.com/Irfandroid/reel)
+- Relay: [Irfandroid/relay](https://github.com/Irfandroid/relay)
+- Slate: [Irfandroid/slate](https://github.com/Irfandroid/slate)
 - Motif Explorer: [Irfandroid/motif-explorer](https://github.com/Irfandroid/motif-explorer)
 - Component Lab: [Irfandroid/component-lab](https://github.com/Irfandroid/component-lab)
 - Dataset Explorer: [Irfandroid/dataset-analis](https://github.com/Irfandroid/dataset-analis)

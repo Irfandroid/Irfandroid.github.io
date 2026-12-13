@@ -156,6 +156,111 @@ export const caseStudies: CaseStudy[] = [
     source: "https://github.com/Irfandroid/brief",
     color: true,
   },
+  {
+    slug: "circle",
+    title: "Circle",
+    year: "2026",
+    role: "Front-end, feed interaction",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A local-first social feed: post, like, comment, filter, and follow, with everything kept in the browser.",
+    problem:
+      "Social UIs are mostly state: optimistic likes, comment threads, empty filters, and a feed that has to survive a reload.",
+    build:
+      "A seeded feed, a composer with a 280-character counter, optimistic like and comment updates, a follow rail, All and Following filters, and localStorage persistence that falls back to seed data.",
+    result:
+      "Posting, liking, commenting, and following survive reloads; filters have explicit empty states; the feed works at 360px with full keyboard control.",
+    image: "/img/work-circle.jpg",
+    alt: "Circle feed with a composer, post list, and following rail",
+    heroImage: "/img/case-circle.jpg",
+    demo: "/demos/circle/",
+    source: "https://github.com/Irfandroid/circle",
+    color: true,
+  },
+  {
+    slug: "kios",
+    title: "Kios",
+    year: "2026",
+    role: "Front-end, checkout flow",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A storefront and three-step checkout for sample editions, with cart persistence and field-level validation.",
+    problem:
+      "Checkout demos often stop at the cart. The hard parts are quantities, totals, validation, and a clear end state.",
+    build:
+      "Eight sample works with search and filters, a persisted cart drawer, quantity and remove controls, flat shipping math, and contact, shipping, and review steps with inline errors and focus to the first invalid field.",
+    result:
+      "A demo order can be placed end to end, the cart clears, and the confirmation says plainly that nothing was charged or shipped. Keyboard and 390px checks pass.",
+    image: "/img/work-kios.jpg",
+    alt: "Kios storefront with an oversized headline and sample edition catalogue",
+    heroImage: "/img/case-kios.jpg",
+    demo: "/demos/kios/",
+    source: "https://github.com/Irfandroid/kios",
+    color: true,
+  },
+  {
+    slug: "reel",
+    title: "Reel",
+    year: "2026",
+    role: "Front-end, media catalogue",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A film catalogue with search, genre filters, a watchlist, and a keyboard-accessible detail dialog.",
+    problem:
+      "Catalogue UIs need to stay fast and legible with dense metadata, filters, empty results, and a detail view that does not lose the user's place.",
+    build:
+      "Twelve sample films with CSS poster art, title and director search, genre chips, a persisted watchlist, and a focus-trapped dialog that returns focus to the card that opened it.",
+    result:
+      "Filters and watchlist survive reloads; the dialog closes on Escape; mobile drops to two columns with no overflow.",
+    image: "/img/work-reel.jpg",
+    alt: "Reel film catalogue with dark cinema styling and poster grid",
+    heroImage: "/img/case-reel.jpg",
+    demo: "/demos/reel/",
+    source: "https://github.com/Irfandroid/reel",
+    color: true,
+  },
+  {
+    slug: "relay",
+    title: "Relay",
+    year: "2026",
+    role: "Front-end, local-first state",
+    stack: "React, TypeScript, CSS, Web APIs",
+    summary:
+      "A messaging UI that syncs across open browser tabs with BroadcastChannel, keeping history locally.",
+    problem:
+      "Messaging feels broken when state is stale across tabs. A demo can still show real-time behavior without a backend.",
+    build:
+      "Four conversations with unread counts, a thread view, Enter to send and Shift+Enter for a newline, a BroadcastChannel sync layer, localStorage history, and a storage fallback.",
+    result:
+      "Messages sent in one tab appear in another; unread counts update on open; mobile switches from list to thread with a back action.",
+    image: "/img/work-relay.jpg",
+    alt: "Relay two-pane messaging interface with conversation list and thread",
+    heroImage: "/img/case-relay.jpg",
+    demo: "/demos/relay/",
+    source: "https://github.com/Irfandroid/relay",
+    color: true,
+  },
+  {
+    slug: "slate",
+    title: "Slate",
+    year: "2026",
+    role: "Front-end, editor",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "A markdown notes app with live preview, search, local persistence, and .md export.",
+    problem:
+      "Note apps need an editor that does not fight the writer: clear focus, safe rendering, and a library that stays out of the way.",
+    build:
+      "A three-pane desktop layout, note CRUD with confirmation, search, a hand-written markdown renderer that returns React nodes, localStorage persistence, keyboard shortcuts, and Blob export.",
+    result:
+      "Notes survive reloads, preview covers headings, lists, code, and links without raw HTML, and mobile toggles between write and preview.",
+    image: "/img/work-slate.jpg",
+    alt: "Slate three-pane markdown editor with library, editor, and preview",
+    heroImage: "/img/case-slate.jpg",
+    demo: "/demos/slate/",
+    source: "https://github.com/Irfandroid/slate",
+    color: true,
+  },
 ];
 
 export const cvProjects = [
@@ -208,6 +313,56 @@ export const cvProjects = [
       "Client-side CSV and TSV explorer with type inference, charts, and a 420-row sample. No framework and no dependencies.",
     href: "/demos/dataset-explorer/index.html",
     repo: "https://github.com/Irfandroid/dataset-analis",
+  },
+  {
+    slug: "circle",
+    title: "Circle",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Local-first social feed with composer, likes, comments, filters, and a following rail.",
+    href: "/demos/circle/",
+    repo: "https://github.com/Irfandroid/circle",
+  },
+  {
+    slug: "kios",
+    title: "Kios",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Storefront with search, cart, and a validated three-step checkout ending in a demo order.",
+    href: "/demos/kios/",
+    repo: "https://github.com/Irfandroid/kios",
+  },
+  {
+    slug: "reel",
+    title: "Reel",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Film catalog with search, genre filters, watchlist, and a keyboard-accessible detail dialog.",
+    href: "/demos/reel/",
+    repo: "https://github.com/Irfandroid/reel",
+  },
+  {
+    slug: "relay",
+    title: "Relay",
+    year: "2026",
+    stack: "React, TypeScript, CSS, Web APIs",
+    summary:
+      "Local-first messaging UI that syncs messages across browser tabs with BroadcastChannel.",
+    href: "/demos/relay/",
+    repo: "https://github.com/Irfandroid/relay",
+  },
+  {
+    slug: "slate",
+    title: "Slate",
+    year: "2026",
+    stack: "React, TypeScript, CSS",
+    summary:
+      "Markdown notes with live preview, search, local persistence, and .md export.",
+    href: "/demos/slate/",
+    repo: "https://github.com/Irfandroid/slate",
   },
 ];
 

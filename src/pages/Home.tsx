@@ -79,9 +79,11 @@ function ProjectCard({ study, index }: { study: CaseStudy; index: number }) {
 
 export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
   useTitle("Muhamad Irfan Afriyansyah - Front-End Developer");
-  const demos = caseStudies.filter((study) => study.demo);
+  const appSlugs = ["circle", "kios", "reel", "relay", "slate"];
+  const appStudies = caseStudies.filter((study) => appSlugs.includes(study.slug));
+  const demos = caseStudies.filter((study) => study.demo && !appSlugs.includes(study.slug));
   const featured = caseStudies.find((study) => study.slug === "tint");
-  const work = caseStudies.filter((study) => study.slug !== "tint");
+  const work = caseStudies.filter((study) => study.slug !== "tint" && !appSlugs.includes(study.slug));
   const featuredPalette = makePalette(featured?.seed ?? "#B4552D");
   const workSpans = [
     "md:col-span-7",
@@ -110,7 +112,7 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
                 <ArrowDown size={15} weight="regular" />
               </a>
               <a
-                href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=5"
+                href="/cv/muhamad-irfan-afriyansyah-cv.pdf?v=6"
                 download
                 className="btn btn-secondary"
               >
@@ -212,6 +214,67 @@ export function Home({ onOpenPalette }: { onOpenPalette: () => void }) {
               className={workSpans[index]}
             >
               <ProjectCard study={study} index={index} />
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section id="apps" className="shell scroll-mt-20 py-16 md:py-24">
+        <Reveal>
+          <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.05] tracking-[-0.03em]">
+            React app studies
+          </h2>
+          <p className="mt-3 max-w-[58ch] text-base leading-relaxed text-muted">
+            Five small apps from freeCodeCamp's list: social, commerce, entertainment, messaging,
+            and productivity. Each is a standalone repo with a live demo.
+          </p>
+        </Reveal>
+
+        <div className="mt-10 grid gap-x-6 gap-y-12 md:mt-12 md:grid-cols-2">
+          {appStudies.map((study, index) => (
+            <Reveal key={study.slug} delay={(index % 2) * 0.06}>
+              <article>
+                <Link to={`/work/${study.slug}`} className="group block">
+                  <div className="aspect-[3/2] overflow-hidden border border-line bg-surface">
+                    <img
+                      src={study.image}
+                      alt={study.alt}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-500 ease-out group-hover:scale-[1.02]"
+                    />
+                  </div>
+                  <div className="mt-4 flex items-baseline justify-between gap-4">
+                    <h3 className="flex items-center gap-1.5 text-lg tracking-[-0.015em]">
+                      {study.title}
+                      <ArrowRight
+                        size={14}
+                        className="mt-0.5 text-muted transition-colors duration-150 ease-out group-hover:text-accent"
+                      />
+                    </h3>
+                    <span className="meta">{study.year}</span>
+                  </div>
+                </Link>
+                <p className="mt-1 text-sm leading-relaxed text-muted">{study.summary}</p>
+                <div className="mt-3 flex items-center gap-5 text-sm">
+                  {study.demo ? (
+                    <DemoLink href={study.demo} className="link-quiet inline-flex items-center gap-1">
+                      Live demo
+                      <ArrowUpRight size={12} weight="regular" />
+                    </DemoLink>
+                  ) : null}
+                  {study.source ? (
+                    <a
+                      href={study.source}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="link-quiet inline-flex items-center gap-1"
+                    >
+                      Source
+                      <ArrowUpRight size={12} weight="regular" />
+                    </a>
+                  ) : null}
+                </div>
+              </article>
             </Reveal>
           ))}
         </div>
