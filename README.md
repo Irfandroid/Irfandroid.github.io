@@ -55,6 +55,7 @@ npm run preview  # serve the build
 ## Source links
 
 - This site: [Irfandroid/Irfandroid.github.io](https://github.com/Irfandroid/Irfandroid.github.io)
+- Troli: [Irfandroid/troli](https://github.com/Irfandroid/troli)
 - Tint: [Irfandroid/tint](https://github.com/Irfandroid/tint)
 - Loom: [Irfandroid/loom](https://github.com/Irfandroid/loom)
 - Brief: [Irfandroid/brief](https://github.com/Irfandroid/brief)

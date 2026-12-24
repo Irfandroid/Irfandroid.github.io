@@ -10,6 +10,7 @@ const routes = [
   "demos/brief",
   "demos/motif-explorer",
   "demos/components",
+  "work/troli",
   "work/tint",
   "work/loom",
   "work/brief",

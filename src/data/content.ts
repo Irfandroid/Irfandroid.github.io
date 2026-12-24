@@ -33,6 +33,24 @@ export const profile = {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "troli",
+    title: "Troli",
+    year: "2026",
+    role: "AI engineering, backend, evaluation",
+    stack: "Python, FastAPI, Shopify CSV, Pydantic, vanilla JS",
+    summary:
+      "A grounded product-answer-to-checkout agent for a synthetic Shopify store: answers price, stock, and shipping, then creates a cart permalink or hands off to a human.",
+    problem:
+      "A Shopify brand can answer a WhatsApp product question quickly and still lose the sale when the shopper has to find the right variant, check stock and shipping, and reach checkout. A general chatbot makes it worse if it invents a price, promises an out-of-stock size, or emits a dead checkout link.",
+    build:
+      "The catalog loads from a Shopify product CSV with variant-level prices, compare-at prices, and stock. A deterministic rules planner selects intent and slots, six validated tools return every number and URL, and the agent keeps per-session product, variant, city, and quantity context. Checkout links are issued only for in-stock variants with quantity 1 to 5; order status, refunds, wholesale, injection, and unknown requests create handoff tickets. A single-page UI shows grounded replies, product cards, checkout calls to action, handoff badges, and funnel counts.",
+    result:
+      "All 42 authored cases pass with 100% intent, status, tool, fact, checkout, and handoff accuracy, alongside 315 pytest tests. The offline run measures p50 4.14 ms and p95 5.78 ms over 46 in-process requests. The catalog, store, variant IDs, and traffic are synthetic; no live Shopify or WhatsApp integration or conversion claim exists.",
+    image: "/img/work-troli.jpg",
+    alt: "Troli chat demo showing an Everyday Hoodie product card and checkout link with live funnel metrics",
+    source: "https://github.com/Irfandroid/troli",
+  },
+  {
     slug: "tint",
     title: "Tint",
     year: "2026",
